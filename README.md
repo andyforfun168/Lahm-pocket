@@ -6,7 +6,17 @@
 
 <p align="center"><a href="https://andyforfun168.github.io/Lahm-pocket/"><img src="docs/media/start-game.svg" alt="开始游戏" width="260" height="58"></a></p>
 
-<p align="center"><a href="https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.9">V29.9 更新与下载</a>　 ·　 <a href="docs/player-guide.md">手机安装与更新</a>　 ·　 <a href="docs/releases/README.md">历代更新</a></p>
+<p align="center"><a href="https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.9.1">V29.9.1 更新与下载</a>　 ·　 <a href="docs/player-guide.md">手机安装与更新</a>　 ·　 <a href="docs/releases/README.md">历代更新</a></p>
+
+## V29.9.1 三系导师指引修订
+
+1. **三系导师指引更贴合成长进度**：先检查魔法入门课是否结业，再结合成长阶段和探索进度给出提示，保留三位导师各自的性格。
+
+2. **明确下一步该做什么**：基础尚未学好时引导先学习；课时已满但尚未领证时，提醒前往校长办公室；基础结业后，再按成长阶段给出后续线索。
+
+3. **课程入口提示统一**：点击课程卡片或灰色学习按钮，会显示相同的导师指引；满足学习前置后，正常展开课程明细。
+
+[阅读 V29.9.1 更新公告 →](docs/releases/RELEASE-v29.9.1.md) · [发布与下载 →](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.9.1)
 
 ## V29.9 拉姆王的试炼
 
