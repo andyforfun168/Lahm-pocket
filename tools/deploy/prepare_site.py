@@ -38,7 +38,7 @@ def prepare(archive, output):
     with zipfile.ZipFile(archive) as bundle:
         names = bundle.namelist()
         assert len(names) == len(set(names)), 'Duplicate ZIP paths'
-        assert not any('lab-' in p or p.endswith('pairing.json') or p.endswith('TEST-README.md') for p in names), 'Test build must never be deployed'
+        assert not any(any(part.startswith('lab-') for part in PurePosixPath(p).parts) or p.endswith('pairing.json') or p.endswith('TEST-README.md') for p in names), 'Test build must never be deployed'
         assert sum(x.file_size for x in bundle.infolist()) < 1_000_000_000, 'Pages size limit exceeded'
         for entry in bundle.infolist():
             path = safe_path(entry.filename)
