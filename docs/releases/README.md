@@ -6,7 +6,7 @@
 
 | 版本 | 图文公告 | 发布与下载 |
 | --- | --- | --- |
-| V29.9.2 | [成长与旅行修订](RELEASE-v29.9.2.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.9.2) |
+| V29.9.2 | [成长阶段结算与旅行修订](RELEASE-v29.9.2.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.9.2) |
 | V29.9.1 | [三系导师指引修订](RELEASE-v29.9.1.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.9.1) |
 | V29.9 | [拉姆王的试炼](RELEASE-v29.9.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.9) |
 | V29.8 | [成长加速与旅行小路](RELEASE-v29.8.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.8) |
