@@ -1,11 +1,11 @@
 {
   "tag": "v29.9.2",
-  "asset": "pocket-lahm-web-v29.9.2.zip",
-  "sha256": "dd88a93e3c01f265c68dbd50864d5f5154c1dbdce58e0f81f30b863e9a90ce97",
-  "release_id": "r9f802f083b7c79b37956e5db",
-  "resources": 2365,
-  "bytes": 897774010,
-  "zip_bytes": 928891009,
+  "asset": "pocket-lahm-web-v29.9.2-revision-2.zip",
+  "sha256": "b62dd33d75e2eeae4ea91a18a6e2732a8b8970131c1427d77e689d5471d24259",
+  "release_id": "r51f7ac54500b0672beef14ce",
+  "resources": 2366,
+  "bytes": 897777937,
+  "zip_bytes": 928892872,
   "online_files": [
     "_headers",
     "assets/binder-front-blue-faceless-v7.png",
