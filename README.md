@@ -20,7 +20,7 @@
 
 5. **高级与超级的成长值分开累计**：高级阶段的溢出成长值仅用于抵扣本阶段健康陪伴，晋升超级后从 0 开始累计。本次修订会对更新时仍处于超级阶段的存档清零一次超级成长值；已获得神力及其他成长阶段不清零，课程、奖章和旅行记录保留。后续更新不会重复清零。
 
-下载请选择 `pocket-lahm-web-v29.9.2-revision-2.zip` 修订包，原包保留作历史备份。
+下载请选择 `pocket-lahm-web-v29.9.2-revision-3.zip` 修订包，原包保留作历史备份。
 
 [阅读 V29.9.2 更新公告 →](docs/releases/RELEASE-v29.9.2.md) · [发布与下载 →](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.9.2)
 
