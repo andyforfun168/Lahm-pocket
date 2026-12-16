@@ -6,6 +6,7 @@
 
 | 版本 | 图文公告 | 发布与下载 |
 | --- | --- | --- |
+| V30.0 | [拉姆的小心愿，庄园的新委托](RELEASE-v30.0.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v30.0) |
 | V29.9.2 | [成长阶段结算与旅行修订](RELEASE-v29.9.2.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.9.2) |
 | V29.9.1 | [三系导师指引修订](RELEASE-v29.9.1.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.9.1) |
 | V29.9 | [拉姆王的试炼](RELEASE-v29.9.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.9) |
@@ -13,15 +14,15 @@
 | V29.7.2 | [照料数值与弹窗修补](RELEASE-v29.7.2.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.7.2) |
 | V29.7.1 | [黑板、照料说明与手记修订](RELEASE-v29.7.1.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.7.1) |
 | V29.7 | [照料、收藏与小屋主题修订](RELEASE-v29.7.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.7) |
-| V29.6 | [精致小屋与旅行更新](../../README.md#v296-精致小屋与旅行更新) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.6) |
-| V29.5.1 | [小屋动画修复](../../README.md#v2951-小屋动画修复) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.5.1) |
-| V29.5 | [成长、动画与奖章陈列](../../README.md#v295成长动画与奖章陈列) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.5) |
-| V29.3.1 | [照护与旅行信纸修复](../../README.md#v2931照护修复) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.3.1) |
-| V29.3 | [首页图文](../../README.md#v293去宠物店遇见拉姆) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.3) |
-| V29.2 | [首页图文](../../README.md#v292借一点风去旅行) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.2) |
-| V29.1.1 | [背景音乐修复](../../README.md#v2911背景音乐修复) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.1.1) |
-| V29.1 | [首页图文](../../README.md#v291活动结束时拉姆会捎来提醒) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.1) |
-| V29.0 | [首页图文](../../README.md#v290走进藏宝神殿) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.0) |
+| V29.6 | [精致小屋与旅行更新](https://github.com/andyforfun168/Lahm-pocket/blob/f4ed2ed6b66cbbcd0b282bb455b163cdfcc1543c/README.md#v296-精致小屋与旅行更新) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.6) |
+| V29.5.1 | [小屋动画修复](https://github.com/andyforfun168/Lahm-pocket/blob/f4ed2ed6b66cbbcd0b282bb455b163cdfcc1543c/README.md#v2951-小屋动画修复) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.5.1) |
+| V29.5 | [成长、动画与奖章陈列](https://github.com/andyforfun168/Lahm-pocket/blob/f4ed2ed6b66cbbcd0b282bb455b163cdfcc1543c/README.md#v295成长动画与奖章陈列) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.5) |
+| V29.3.1 | [照护与旅行信纸修复](https://github.com/andyforfun168/Lahm-pocket/blob/f4ed2ed6b66cbbcd0b282bb455b163cdfcc1543c/README.md#v2931照护修复) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.3.1) |
+| V29.3 | [首页图文](https://github.com/andyforfun168/Lahm-pocket/blob/f4ed2ed6b66cbbcd0b282bb455b163cdfcc1543c/README.md#v293去宠物店遇见拉姆) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.3) |
+| V29.2 | [首页图文](https://github.com/andyforfun168/Lahm-pocket/blob/f4ed2ed6b66cbbcd0b282bb455b163cdfcc1543c/README.md#v292借一点风去旅行) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.2) |
+| V29.1.1 | [背景音乐修复](https://github.com/andyforfun168/Lahm-pocket/blob/f4ed2ed6b66cbbcd0b282bb455b163cdfcc1543c/README.md#v2911背景音乐修复) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.1.1) |
+| V29.1 | [首页图文](https://github.com/andyforfun168/Lahm-pocket/blob/f4ed2ed6b66cbbcd0b282bb455b163cdfcc1543c/README.md#v291活动结束时拉姆会捎来提醒) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.1) |
+| V29.0 | [首页图文](https://github.com/andyforfun168/Lahm-pocket/blob/f4ed2ed6b66cbbcd0b282bb455b163cdfcc1543c/README.md#v290走进藏宝神殿) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.0) |
 | V28.5 | [首页图文](https://github.com/andyforfun168/Lahm-pocket/blob/c97808964bf9c05bcea33807be9a5839df989961/README.md#v285把旅行惊喜带回家) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v28.5) |
 | V28.2 | [首页图文](https://github.com/andyforfun168/Lahm-pocket/blob/c97808964bf9c05bcea33807be9a5839df989961/README.md#v282回到拉姆课堂) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v28.2) |
 | V28.0 | [阅读公告](RELEASE-v28.0.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v28.0) |
