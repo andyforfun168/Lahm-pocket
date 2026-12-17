@@ -6,6 +6,7 @@
 
 | 版本 | 图文公告 | 发布与下载 |
 | --- | --- | --- |
+| V30.1 | [每日心愿修复](RELEASE-v30.1.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v30.1) |
 | V30.0 | [拉姆的小心愿，庄园的新委托](RELEASE-v30.0.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v30.0) |
 | V29.9.2 | [成长阶段结算与旅行修订](RELEASE-v29.9.2.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.9.2) |
 | V29.9.1 | [三系导师指引修订](RELEASE-v29.9.1.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v29.9.1) |
