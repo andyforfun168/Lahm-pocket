@@ -6,9 +6,22 @@
 
 <p align="center"><a href="https://andyforfun168.github.io/Lahm-pocket/"><img src="docs/media/start-game.svg" alt="开始游戏" width="260" height="58"></a></p>
 
-<p align="center"><a href="https://github.com/andyforfun168/Lahm-pocket/releases/tag/v30.0">V30.0 更新与下载</a>　 ·　 <a href="docs/player-guide.md">手机安装与更新</a>　 ·　 <a href="docs/releases/README.md">历代更新</a></p>
+<p align="center"><a href="https://github.com/andyforfun168/Lahm-pocket/releases/tag/v30.1">V30.1 更新与下载</a>　 ·　 <a href="docs/player-guide.md">手机安装与更新</a>　 ·　 <a href="docs/releases/README.md">历代更新</a></p>
 
-## V30.0 拉姆的小心愿，庄园的新委托
+## V30.1 每日心愿修复
+
+1. **送对物品，拉姆就用上啦。** 完成每日心愿时只扣 1 件物品。食物、饮料和清洁用品会像在小屋里使用一样恢复对应属性，也会计入当天的照料进度。
+2. **每次送对可得 10 摩尔豆和 7 点成长值。** 心愿奖励 2 点成长值，照料再加 5 点。对应属性已满也能交付，照常领奖。手记会写明实际恢复量和奖励。
+3. **每周委托保持不变。** 仍可分批交齐 6 件，获得 40 摩尔豆和 6 点成长值。更新前已经领过奖励的心愿不会重复发奖。
+
+网页版刷新原页面即可。已安装离线包的小摩尔，请从原入口联网打开游戏，进入设置里的「离线下载与更新」，点击「检查更新」，按提示下载并选择「保存进度并打开新版」。无需重新安装，请保留原图标和网站数据。
+
+[阅读 V30.1 更新公告 →](docs/releases/RELEASE-v30.1.md)
+
+<details>
+<summary>V30.0 拉姆的小心愿，庄园的新委托（历史公告）</summary>
+
+以下为 V30.0 发布时的说明。每日心愿的照料和成长值奖励已在 V30.1 调整。
 
 <p align="center"><img src="docs/media/pocket-lahm-v30.0-delivery.jpg" alt="从背包挑选泡泡浴，分批完成彩虹姐姐的委托" width="360"><br><sub>今天先送两瓶，剩下的可以慢慢攒。</sub></p>
 
@@ -49,6 +62,8 @@
 Duo 适配按浏览器能力与可用视口生效。已完成浏览器模拟，主屏幕模式下的状态栏、安全区、键盘和旋转仍待真机确认。
 
 [阅读 V30.0 更新公告 →](docs/releases/RELEASE-v30.0.md) · [发布与下载 →](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v30.0)
+
+</details>
 
 ## Contributors · 贡献者
 
