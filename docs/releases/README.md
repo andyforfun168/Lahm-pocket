@@ -6,6 +6,7 @@
 
 | 版本 | 图文公告 | 发布与下载 |
 | --- | --- | --- |
+| V31.2.1 | [小屋动作显示修复](RELEASE-v31.2.1.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v31.2.1) |
 | V31.2 | [把陪伴好好收藏](RELEASE-v31.2.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v31.2) |
 | V31.1 | [超级拉姆小屋动画修复](RELEASE-v31.1.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v31.1) |
 | V31.0 | [拉姆的心愿，庄园的谢礼](RELEASE-v31.0.md) | [发布页](https://github.com/andyforfun168/Lahm-pocket/releases/tag/v31.0) |
